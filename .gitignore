@@ -1,0 +1,14 @@
+# Dependencias
+Lumina/node_modules/
+Lumina/backend/node_modules/
+
+# Variables de entorno
+Lumina/.env
+Lumina/backend/.env
+
+# Base de datos local
+Lumina/backend/chat.db
+
+# Archivos temporales
+*.log
+.DS_Store
